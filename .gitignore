@@ -1,0 +1,21 @@
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env*
+!frontend/.env.example
+
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.sqlite3
+backend/.env
+backend/.pytest_cache/
+backend/.coverage
+
+# Editors and OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
